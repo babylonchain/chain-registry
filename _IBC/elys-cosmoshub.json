@@ -1,0 +1,23 @@
+{
+  "name": "elys",
+  "chain_id": "elys-1",
+  "network_type": "cosmos",
+  "logo_URIs": {
+    "png": "https://raw.githubusercontent.com/<username>/chain-logos/main/elys.png",
+    "svg": "https://raw.githubusercontent.com/<username>/chain-logos/main/elys.svg"
+  },
+  "bech32_prefix": "elys",
+  "denom": "uelys",
+  "gas_price": {
+    "low": 0.01,
+    "average": 0.025,
+    "high": 0.04
+  },
+  "explorers": [
+    {
+      "name": "Mintscan",
+      "url": "https://mintscan.io/elys",
+      "tx_page": "https://mintscan.io/elys/txs/{txHash}"
+    }
+  ]
+}
